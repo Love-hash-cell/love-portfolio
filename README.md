@@ -1,4 +1,4 @@
-# 💻 Love Tyagi — Personal Portfolio
+# 💻 Love — Personal Portfolio
 
 <p align="center">
   <strong>Software Developer • Full Stack Developer • AI/ML Enthusiast</strong>
