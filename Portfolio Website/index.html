@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Makes the website responsive on mobile/tablet devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website title shown in browser tab -->
+    <title>Love | Software Developer & AI/ML Enthusiast</title>
+
+    <!-- Short description for search engines -->
+    <meta
+        name="description"
+        content="Portfolio of Love — Software Developer, Full Stack Developer and AI/ML Enthusiast."
+    >
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind custom configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+
+                    colors: {
+                        primary: '#8b5cf6',
+                        secondary: '#06b6d4',
+                    },
+
+                    boxShadow: {
+                        glow: '0 0 40px rgba(139, 92, 246, 0.25)',
+                        cyanGlow: '0 0 35px rgba(6, 182, 212, 0.25)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Typed.js for animated profession text -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+</head>
+
+
+<body class="bg-[#070711] text-white selection:bg-purple-500/30">
+
+    <!-- =========================================================
+         BACKGROUND EFFECTS
+         Decorative gradient blobs used to create a premium UI.
+    ========================================================== -->
+
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+
+        <!-- Purple glow -->
+        <div
+            class="absolute -top-40 -left-40 h-[500px] w-[500px]
+                   rounded-full bg-purple-600/10 blur-[120px]"
+        ></div>
+
+        <!-- Cyan glow -->
+        <div
+            class="absolute top-[30%] -right-40 h-[450px] w-[450px]
+                   rounded-full bg-cyan-500/10 blur-[120px]"
+        ></div>
+
+        <!-- Bottom purple glow -->
+        <div
+            class="absolute bottom-0 left-[30%] h-[400px] w-[400px]
+                   rounded-full bg-purple-500/10 blur-[130px]"
+        ></div>
+    </div>
+
+
+    <!-- =========================================================
+         NAVBAR
+         Contains logo and navigation links.
+    ========================================================== -->
+
+    <header
+        id="navbar"
+        class="fixed top-0 left-0 z-50 w-full
+               border-b border-white/5 bg-[#070711]/70
+               backdrop-blur-xl"
+    >
+
+        <div
+            class="mx-auto flex max-w-7xl items-center
+                   justify-between px-6 py-4 lg:px-8"
+        >
+
+            <!-- Logo -->
+            <a
+                href="#home"
+                class="text-2xl font-extrabold tracking-tight"
+            >
+                Love<span class="text-purple-400">.</span>
+            </a>
+
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden items-center gap-8 md:flex">
+
+                <a href="#home" class="nav-link active">Home</a>
+
+                <a href="#about" class="nav-link">About</a>
+
+                <a href="#skills" class="nav-link">Skills</a>
+
+                <a href="#projects" class="nav-link">Projects</a>
+
+                <a href="#experience" class="nav-link">Experience</a>
+
+                <a href="#research" class="nav-link">Research</a>
+
+                <a href="#contact" class="nav-link">Contact</a>
+
+            </nav>
+
+
+            <!-- Desktop Resume Button -->
+            <a
+                href="assets/Lovetyagiresume.pdf"
+                download
+                class="hidden rounded-full border border-purple-400/30
+                       bg-purple-500/10 px-5 py-2.5 text-sm font-semibold
+                       text-purple-300 transition duration-300
+                       hover:bg-purple-500/20 hover:shadow-glow md:block"
+            >
+                Download CV
+            </a>
+
+
+            <!-- Mobile Menu Button -->
+            <button
+                id="menu-btn"
+                class="rounded-lg border border-white/10
+                       p-2 text-gray-300 md:hidden"
+                aria-label="Open navigation menu"
+            >
+                <span class="block h-0.5 w-6 bg-white mb-1.5"></span>
+                <span class="block h-0.5 w-6 bg-white mb-1.5"></span>
+                <span class="block h-0.5 w-6 bg-white"></span>
+            </button>
+
+        </div>
+
+
+        <!-- Mobile Navigation -->
+        <nav
+            id="mobile-menu"
+            class="hidden border-t border-white/5 bg-[#070711]/95
+                   px-6 py-5 md:hidden"
+        >
+
+            <div class="flex flex-col gap-5">
+
+                <a href="#home" class="mobile-link">Home</a>
+
+                <a href="#about" class="mobile-link">About</a>
+
+                <a href="#skills" class="mobile-link">Skills</a>
+
+                <a href="#projects" class="mobile-link">Projects</a>
+
+                <a href="#experience" class="mobile-link">Experience</a>
+
+                <a href="#research" class="mobile-link">Research</a>
+
+                <a href="#contact" class="mobile-link">Contact</a>
+
+                <a
+                    href="assets/Lovetyagiresume.pdf"
+                    download
+                    class="mt-2 rounded-full bg-purple-500 px-5 py-3
+                           text-center font-semibold"
+                >
+                    Download CV
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================================================
+         HERO SECTION
+         Main introduction section of the portfolio.
+    ========================================================== -->
+
+    <main>
+
+        <section
+            id="home"
+            class="relative flex min-h-screen items-center
+                   overflow-hidden px-6 pt-28 lg:px-8"
+        >
+
+            <div
+                class="mx-auto grid w-full max-w-7xl
+                       items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]"
+            >
+
+                <!-- Hero Text -->
+                <div class="reveal">
+
+                    <!-- Small introduction -->
+                    <div
+                        class="mb-5 inline-flex items-center gap-2
+                               rounded-full border border-purple-400/20
+                               bg-purple-500/10 px-4 py-2 text-sm
+                               text-purple-300"
+                    >
+                        <span
+                            class="h-2 w-2 animate-pulse rounded-full
+                                   bg-green-400"
+                        ></span>
+
+                        Available for opportunities
+                    </div>
+
+
+                    <p class="mb-3 text-lg font-medium text-gray-400">
+                        Hi, I'm
+                    </p>
+
+
+                    <!-- Main Name -->
+                    <h1
+                        class="text-5xl font-extrabold tracking-tight
+                               sm:text-6xl lg:text-7xl"
+                    >
+                        Love<span class="text-gradient">.</span>
+                    </h1>
+
+
+                    <!-- Animated Role -->
+                    <h2
+                        class="mt-4 text-2xl font-bold text-gray-200
+                               sm:text-3xl"
+                    >
+                        I'm a
+                        <span
+                            id="typed-text"
+                            class="text-gradient"
+                        ></span>
+                    </h2>
+
+
+                    <!-- Professional summary -->
+                    <p
+                        class="mt-6 max-w-2xl text-base leading-8
+                               text-gray-400 sm:text-lg"
+                    >
+                        Aspiring Software Developer skilled in Python,
+                        focused on Full Stack Development and Machine
+                        Learning to build scalable and intelligent
+                        solutions.
+                    </p>
+
+
+                    <!-- CTA Buttons -->
+                    <div
+                        class="mt-8 flex flex-col gap-4 sm:flex-row"
+                    >
+
+                        <a
+                            href="#projects"
+                            class="gradient-btn rounded-full px-7 py-3.5
+                                   text-center font-semibold"
+                        >
+                            View My Projects
+                            <span class="ml-2">→</span>
+                        </a>
+
+
+                        <a
+                            href="assets/Lovetyagiresume.pdf"
+                            download
+                            class="rounded-full border border-white/10
+                                   bg-white/5 px-7 py-3.5 text-center
+                                   font-semibold text-gray-200
+                                   transition hover:bg-white/10"
+                        >
+                            Download Resume
+                        </a>
+
+                    </div>
+
+
+                    <!-- Social Links -->
+                    <div class="mt-8 flex items-center gap-4">
+
+                        <a
+                            href="https://github.com/Love-hash-cell"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-btn"
+                            aria-label="GitHub"
+                        >
+                            GH
+                        </a>
+
+
+                        <a
+                            href="https://www.linkedin.com/in/love-102a78320"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-btn"
+                            aria-label="LinkedIn"
+                        >
+                            in
+                        </a>
+
+
+                        <a
+                            href="mailto:Lovetyagi659@gmail.com"
+                            class="social-btn"
+                            aria-label="Email"
+                        >
+                            @
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Hero Visual -->
+                <div class="relative mx-auto reveal delay-200">
+
+                    <!-- Decorative rotating ring -->
+                    <div
+                        class="absolute inset-4 animate-spin-slow
+                               rounded-full border border-purple-400/20"
+                    ></div>
+
+
+                    <!-- Main profile visual -->
+                    <div
+                        class="relative mx-auto flex h-[310px] w-[310px]
+                               items-center justify-center rounded-full
+                               border border-purple-400/30
+                               bg-gradient-to-br
+                               from-purple-500/20 via-[#10101d]
+                               to-cyan-500/10
+                               shadow-[0_0_100px_rgba(139,92,246,0.18)]
+                               sm:h-[390px] sm:w-[390px]"
+                    >
+
+                        <!-- Inner glow -->
+                        <div
+                            class="absolute inset-8 rounded-full
+                                   bg-gradient-to-br from-purple-500/20
+                                   to-cyan-500/10 blur-2xl"
+                        ></div>
+
+
+                        <!-- =========================================================
+     PROFILE PHOTO
+     Displays my professional profile picture.
+========================================================= -->
+
+<div
+    class="relative h-44 w-44 overflow-hidden rounded-full
+           border-2 border-purple-400/30
+           shadow-[0_0_50px_rgba(139,92,246,0.25)]
+           sm:h-56 sm:w-56"
+>
+
+    <!-- Actual profile image -->
+    <img
+        src="assets/photo.png"
+        alt="Love - Software Developer and AI/ML Enthusiast"
+        class="h-full w-full object-cover"
+    >
+
+</div>
+
+
+                        <!-- Floating tech badges -->
+                        <div
+                            class="floating-card absolute -left-3 top-16
+                                   rounded-xl border border-white/10
+                                   bg-[#11111d]/90 px-4 py-2
+                                   text-sm font-semibold shadow-xl
+                                   backdrop-blur-xl"
+                        >
+                            Python
+                        </div>
+
+
+                        <div
+                            class="floating-card absolute -right-5 top-28
+                                   rounded-xl border border-white/10
+                                   bg-[#11111d]/90 px-4 py-2
+                                   text-sm font-semibold shadow-xl
+                                   backdrop-blur-xl"
+                        >
+                            AI / ML
+                        </div>
+
+
+                        <div
+                            class="floating-card absolute -bottom-3 left-1/2
+                                   -translate-x-1/2 rounded-xl
+                                   border border-white/10
+                                   bg-[#11111d]/90 px-4 py-2
+                                   text-sm font-semibold shadow-xl
+                                   backdrop-blur-xl"
+                        >
+                            Full Stack
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================================
+             STATS SECTION
+             Highlights important resume achievements.
+        ========================================================== -->
+
+        <section class="border-y border-white/5 bg-white/[0.02]">
+
+            <div
+                class="mx-auto grid max-w-7xl grid-cols-2
+                       px-6 py-10 sm:grid-cols-4 lg:px-8"
+            >
+
+                <div class="stat-item">
+                    <strong>9.78</strong>
+                    <span>CGPA</span>
+                </div>
+
+                <div class="stat-item">
+                    <strong>2+</strong>
+                    <span>Internships</span>
+                </div>
+
+                <div class="stat-item">
+                    <strong>3</strong>
+                    <span>Research Papers</span>
+                </div>
+
+                <div class="stat-item">
+                    <strong>94.3%</strong>
+                    <span>ML Accuracy</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================================
+             ABOUT SECTION
+        ========================================================== -->
+
+        <section id="about" class="section-container">
+
+            <div class="section-heading reveal">
+
+                <span>ABOUT ME</span>
+
+                <h2>
+                    Building with
+                    <span class="text-gradient">purpose.</span>
+                </h2>
+
+                <p>
+                    A developer passionate about software engineering,
+                    machine learning and turning ideas into useful
+                    digital products.
+                </p>
+
+            </div>
+
+
+            <div class="grid gap-8 lg:grid-cols-2">
+
+                <!-- About Card -->
+                <div class="glass-card reveal">
+
+                    <h3 class="mb-5 text-2xl font-bold">
+                        Who I Am
+                    </h3>
+
+                    <p class="leading-8 text-gray-400">
+                        I'm an aspiring Software Developer with a strong
+                        interest in Full Stack Development and Machine
+                        Learning. I enjoy working with Python, modern
+                        web technologies and data-driven solutions.
+                    </p>
+
+                    <p class="mt-5 leading-8 text-gray-400">
+                        My experience includes Zoho CRM and Creator
+                        customization, workflow automation, API
+                        integrations, full-stack development and
+                        hands-on AI/ML projects.
+                    </p>
+
+                </div>
+
+
+                <!-- Education Card -->
+                <div class="glass-card reveal delay-100">
+
+                    <p class="mb-2 text-sm font-semibold uppercase
+                              tracking-widest text-purple-400">
+                        Education
+                    </p>
+
+                    <h3 class="text-2xl font-bold">
+                        B.Tech — Computer Science & Engineering
+                    </h3>
+
+                    <p class="mt-2 text-gray-400">
+                        COER University, Roorkee
+                    </p>
+
+                    <p class="mt-1 text-sm text-gray-500">
+                        2024 — 2028
+                    </p>
+
+
+                    <div class="mt-8 grid grid-cols-3 gap-4">
+
+                        <div class="mini-stat">
+                            <strong>9.78</strong>
+                            <span>CGPA</span>
+                        </div>
+
+                        <div class="mini-stat">
+                            <strong>91.4%</strong>
+                            <span>Class XII</span>
+                        </div>
+
+                        <div class="mini-stat">
+                            <strong>94.8%</strong>
+                            <span>Class X</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================================
+             SKILLS SECTION
+        ========================================================== -->
+
+        <section
+            id="skills"
+            class="section-container"
+        >
+
+            <div class="section-heading reveal">
+
+                <span>TECHNICAL SKILLS</span>
+
+                <h2>
+                    My <span class="text-gradient">toolkit.</span>
+                </h2>
+
+                <p>
+                    Technologies and skills I use to build,
+                    analyze and solve problems.
+                </p>
+
+            </div>
+
+
+            <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+                <!-- Development -->
+                <div class="skill-card reveal">
+
+                    <div class="skill-icon">
+                        &lt;/&gt;
+                    </div>
+
+                    <h3>Development</h3>
+
+                    <div class="skill-tags">
+
+                        <span>Python</span>
+                        <span>C++</span>
+                        <span>Java</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>SQL</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Data & ML -->
+                <div class="skill-card reveal delay-100">
+
+                    <div class="skill-icon">
+                        ML
+                    </div>
+
+                    <h3>Data & Machine Learning</h3>
+
+                    <div class="skill-tags">
+
+                        <span>NumPy</span>
+                        <span>Pandas</span>
+                        <span>Scikit-learn</span>
+                        <span>Matplotlib</span>
+                        <span>Seaborn</span>
+                        <span>Data Cleaning</span>
+                        <span>Preprocessing</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Tools -->
+                <div class="skill-card reveal delay-200">
+
+                    <div class="skill-icon">
+                        ⚙
+                    </div>
+
+                    <h3>Tools & Analytics</h3>
+
+                    <div class="skill-tags">
+
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Power BI</span>
+                        <span>Excel</span>
+                        <span>Problem Solving</span>
+                        <span>Leadership</span>
+                        <span>Communication</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================================
+             PROJECTS SECTION
+             Only actual projects from the resume are included.
+        ========================================================== -->
+
+        <section id="projects" class="section-container">
+
+            <div class="section-heading reveal">
+
+                <span>FEATURED PROJECTS</span>
+
+                <h2>
+                    Things I've <span class="text-gradient">built.</span>
+                </h2>
+
+                <p>
+                    Selected projects combining software development,
+                    data science and machine learning.
+                </p>
+
+            </div>
+
+
+            <div class="grid gap-7 lg:grid-cols-2">
+
+                <!-- Project 1 -->
+                <article class="project-card reveal">
+
+                    <div class="project-number">
+                        01
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-category">
+                            MACHINE LEARNING
+                        </p>
+
+                        <h3>
+                            Liver Disease Prediction Model
+                        </h3>
+
+                        <p>
+                            Developed an end-to-end machine learning
+                            pipeline using clinical data with
+                            preprocessing, feature engineering and
+                            exploratory data analysis.
+                        </p>
+
+
+                        <div class="project-result">
+                            <span>94.3%</span>
+                            <small>Test Accuracy</small>
+                        </div>
+
+
+                        <div class="skill-tags mt-6">
+
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>NumPy</span>
+                            <span>Scikit-learn</span>
+                            <span>Random Forest</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Project 2 -->
+                <article class="project-card reveal delay-100">
+
+                    <div class="project-number">
+                        02
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-category">
+                            DATA SCIENCE
+                        </p>
+
+                        <h3>
+                            Sales Forecasting Dashboard
+                        </h3>
+
+                        <p>
+                            Built an interactive weekly retail sales
+                            forecasting dashboard using Prophet,
+                            Dash and Plotly with dynamic filtering,
+                            confidence intervals and forecast updates.
+                        </p>
+
+
+                        <div class="project-result">
+                            <span>Interactive</span>
+                            <small>Forecasting Dashboard</small>
+                        </div>
+
+
+                        <div class="skill-tags mt-6">
+
+                            <span>Python</span>
+                            <span>Prophet</span>
+                            <span>Dash</span>
+                            <span>Plotly</span>
+                            <span>Pandas</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================================
+             EXPERIENCE SECTION
+        ========================================================== -->
+
+        <section id="experience" class="section-container">
+
+            <div class="section-heading reveal">
+
+                <span>EXPERIENCE</span>
+
+                <h2>
+                    Where I've <span class="text-gradient">learned.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="timeline">
+
+                <!-- Experience 1 -->
+                <div class="timeline-item reveal">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="glass-card">
+
+                        <div
+                            class="flex flex-col justify-between gap-2
+                                   md:flex-row"
+                        >
+
+                            <div>
+
+                                <p class="text-sm font-semibold
+                                          text-purple-400">
+                                    June — July 2026
+                                </p>
+
+                                <h3 class="mt-2 text-xl font-bold">
+                                    Zoho & Full Stack Development Intern
+                                </h3>
+
+                                <p class="mt-1 text-gray-400">
+                                    Bhavatah Soft Tech LLP
+                                </p>
+
+                            </div>
+
+                            <span class="experience-badge">
+                                Outstanding
+                            </span>
+
+                        </div>
+
+
+                        <ul class="mt-6 space-y-3 text-gray-400">
+
+                            <li>
+                                • Worked on Zoho CRM & Creator
+                                customization.
+                            </li>
+
+                            <li>
+                                • Implemented workflow automation and
+                                API integrations.
+                            </li>
+
+                            <li>
+                                • Contributed to full-stack web
+                                development and business applications.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Experience 2 -->
+                <div class="timeline-item reveal">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="glass-card">
+
+                        <p class="text-sm font-semibold text-purple-400">
+                            June 2025
+                        </p>
+
+                        <h3 class="mt-2 text-xl font-bold">
+                            AI & ML with Data Science
+                        </h3>
+
+                        <p class="mt-1 text-gray-400">
+                            Ethical Edufabrica Pvt. Ltd.
+                            in association with AWAAZ, IIT Kharagpur
+                        </p>
+
+                        <p class="mt-5 leading-7 text-gray-400">
+                            Explored core concepts of Artificial
+                            Intelligence and Data Science through
+                            hands-on projects and practical learning.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================================
+             RESEARCH SECTION
+        ========================================================== -->
+
+        <section id="research" class="section-container">
+
+            <div class="section-heading reveal">
+
+                <span>RESEARCH</span>
+
+                <h2>
+                    Beyond <span class="text-gradient">projects.</span>
+                </h2>
+
+                <p>
+                    Research presentations and technical work in
+                    cybersecurity, machine learning and XAI.
+                </p>
+
+            </div>
+
+
+            <div class="grid gap-6">
+
+                <!-- Research 1 -->
+                <article class="research-card reveal">
+
+                    <span class="research-number">
+                        01
+                    </span>
+
+                    <div>
+
+                        <p class="research-status">
+                            ACCEPTED & PRESENTED · IC3SE-2025
+                        </p>
+
+                        <h3>
+                            EDS-DPCXT: Efficient Data Security Using
+                            a Deque-Based Product Cipher and
+                            XOR-Based Transformations
+                        </h3>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Research 2 -->
+                <article class="research-card reveal">
+
+                    <span class="research-number">
+                        02
+                    </span>
+
+                    <div>
+
+                        <p class="research-status">
+                            PRESENTED · ICMCE-2025
+                        </p>
+
+                        <h3>
+                            Spam Detection with Ada Boost and
+                            Random Forest
+                        </h3>
+
+                        <p class="mt-3 text-gray-500">
+                            Published as Chapter 2 in Trends and
+                            Challenges in Electronics and Computer
+                            Systems.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Research 3 -->
+                <article class="research-card reveal">
+
+                    <span class="research-number">
+                        03
+                    </span>
+
+                    <div>
+
+                        <p class="research-status">
+                            PRESENTED · ICCCNT-2025 · IIT INDORE
+                        </p>
+
+                        <h3>
+                            Machine Learning and XAI-Based Approach
+                            for Water Quality Prediction
+                        </h3>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================================
+             CONTACT SECTION
+        ========================================================== -->
+
+        <section
+            id="contact"
+            class="section-container pb-20"
+        >
+
+            <div
+                class="relative overflow-hidden rounded-3xl
+                       border border-purple-400/20
+                       bg-gradient-to-br from-purple-500/10
+                       via-white/[0.02] to-cyan-500/10
+                       p-8 text-center sm:p-12 lg:p-16"
+            >
+
+                <!-- Decorative glow -->
+                <div
+                    class="absolute -right-20 -top-20 h-60 w-60
+                           rounded-full bg-purple-500/20 blur-[100px]"
+                ></div>
+
+
+                <div class="relative reveal">
+
+                    <p
+                        class="text-sm font-bold uppercase
+                               tracking-[0.25em] text-purple-400"
+                    >
+                        Let's Connect
+                    </p>
+
+                    <h2
+                        class="mt-4 text-4xl font-extrabold
+                               sm:text-5xl"
+                    >
+                        Let's build something
+                        <span class="text-gradient">
+                            meaningful.
+                        </span>
+                    </h2>
+
+                    <p
+                        class="mx-auto mt-5 max-w-2xl
+                               leading-8 text-gray-400"
+                    >
+                        I'm always interested in learning,
+                        collaborating and working on meaningful
+                        software and AI/ML projects.
+                    </p>
+
+
+                    <a
+                        href="mailto:Lovetyagi659@gmail.com"
+                        class="gradient-btn mt-8 inline-block
+                               rounded-full px-8 py-4
+                               font-semibold"
+                    >
+                        Say Hello →
+                    </a>
+
+
+                    <div
+                        class="mt-8 flex flex-wrap justify-center
+                               gap-6 text-sm text-gray-400"
+                    >
+
+                        <a
+                            href="mailto:Lovetyagi659@gmail.com"
+                            class="transition hover:text-white"
+                        >
+                            Lovetyagi659@gmail.com
+                        </a>
+
+                        <span class="text-gray-700">•</span>
+
+                        <a
+                            href="https://github.com/Love-hash-cell"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="transition hover:text-white"
+                        >
+                            GitHub
+                        </a>
+
+                        <span class="text-gray-700">•</span>
+
+                        <a
+                            href="https://www.linkedin.com/in/love-102a78320"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="transition hover:text-white"
+                        >
+                            LinkedIn
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================== -->
+
+    <footer
+        class="border-t border-white/5 px-6 py-8"
+    >
+
+        <div
+            class="mx-auto flex max-w-7xl flex-col
+                   items-center justify-between gap-4
+                   text-sm text-gray-500 sm:flex-row"
+        >
+
+            <p>
+                © 2026 Love. All rights reserved.
+            </p>
+
+            <p>
+                Built with HTML, Tailwind CSS & JavaScript.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+
+</body>
+</html>
